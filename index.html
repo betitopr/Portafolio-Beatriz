@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beatriz Coaquira - Portafolio Web</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="#home">BC</a>
+            </div>
+            <ul class="navbar-menu">
+                <li><a href="#home">Inicio</a></li>
+                <li><a href="#about">Sobre Mí</a></li>
+                <li><a href="#skills">Habilidades</a></li>
+                <li><a href="#experience">Experiencia</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header / Hero -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <img src="Logo.png" alt="Beatriz Coaquira" class="hero-image">
+            <h1>Beatriz Coaquira Alcca</h1>
+            <p class="hero-subtitle">Diseño y Desarrollo de Software | Backend & Mobile</p>
+            <div class="hero-cta">
+                <a href="#contact" class="btn btn-primary">Conoce Mi Trabajo</a>
+                <a href="#about" class="btn btn-secondary">Más Sobre Mí</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sobre Mí -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>Sobre Mí</h2>
+            <div class="about-content">
+                <img src="tecsup.jpeg" alt="Foto perfil" class="about-image">
+                <div class="about-text">
+                    <p>
+                        Estudiante de TECSUP con experiencia en soluciones tecnológicas innovadoras. Mi objetivo es generar impacto positivo automatizando procesos. Nivel de inglés B1/B2.
+                    </p>
+                    <p>
+                        Como desarrolladora, me enfoco en crear soluciones escalables y eficientes tanto en backend como en desarrollo móvil. Tengo experiencia liderando proyectos con metodología Scrum y trabajando en equipos multidisciplinarios.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Habilidades -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2>Habilidades</h2>
+            <div class="skills-grid">
+                <!-- Backend -->
+                <article class="skill-card">
+                    <h3>Backend</h3>
+                    <ul class="skill-list">
+                        <li>Laravel</li>
+                        <li>Spring Boot</li>
+                        <li>Django</li>
+                    </ul>
+                </article>
+
+                <!-- Móvil/Frontend -->
+                <article class="skill-card">
+                    <h3>Móvil & Frontend</h3>
+                    <ul class="skill-list">
+                        <li>Kotlin</li>
+                        <li>Flutter</li>
+                        <li>React</li>
+                    </ul>
+                </article>
+
+                <!-- Herramientas -->
+                <article class="skill-card">
+                    <h3>Herramientas & Gestión</h3>
+                    <ul class="skill-list">
+                        <li>Scrum</li>
+                        <li>Gestión de Proyectos</li>
+                        <li>Excel</li>
+                        <li>Power BI</li>
+                    </ul>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experiencia -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2>Experiencia Laboral</h2>
+            <div class="experience-timeline">
+                <!-- Experiencia 1 -->
+                <article class="experience-card">
+                    <div class="experience-header">
+                        <h3>Municipalidad La Joya</h3>
+                        <span class="experience-date">Jun - Ago 2025</span>
+                    </div>
+                    <p class="experience-role">Project Leader & Frontend Developer</p>
+                    <p class="experience-description">
+                        Desarrollo de App de movilidad urbana con Clean Architecture. Lideré el equipo de desarrollo y responsable de la implementación del frontend con las mejores prácticas.
+                    </p>
+                </article>
+
+                <!-- Experiencia 2 -->
+                <article class="experience-card">
+                    <div class="experience-header">
+                        <h3>Fibertel Networks</h3>
+                        <span class="experience-date">Dic - Ene 2025</span>
+                    </div>
+                    <p class="experience-role">Backend & Móvil Developer</p>
+                    <p class="experience-description">
+                        Creación de sistema ISP completo con módulos de facturación y gestión de ancho de banda. Desarrollo de App para técnicos con sincronización en tiempo real.
+                    </p>
+                </article>
+
+                <!-- Experiencia 3 -->
+                <article class="experience-card">
+                    <div class="experience-header">
+                        <h3>Laboratorios La Cooper</h3>
+                        <span class="experience-date">Jun - Ago 2024</span>
+                    </div>
+                    <p class="experience-role">Pasante TI - Backend</p>
+                    <p class="experience-description">
+                        Desarrollo Backend con Laravel para sistema de gestión de riesgos. Implementación de APIs RESTful y base de datos relacional.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Ponerse en Contacto</h2>
+            <p class="contact-subtitle">¿Tienes un proyecto en mente? Me encantaría hablar contigo.</p>
+            <div class="contact-buttons">
+                <a href="mailto:beatriz.coaquira@tecsup.edu.pe" class="btn btn-contact">
+                    <span class="contact-icon">✉</span>
+                    Email
+                </a>
+                <a href="https://linkedin.com/in/beatriz-coaquira" target="_blank" class="btn btn-contact">
+                    <span class="contact-icon">in</span>
+                    LinkedIn
+                </a>
+                <a href="tel:+51926309324" class="btn btn-contact">
+                    <span class="contact-icon">📱</span>
+                    Teléfono
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Beatriz Coaquira. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
